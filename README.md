@@ -26,7 +26,7 @@ learning   CCNA: Introduction to Networks, Linux, data structures & algorithms, 
 building   home lab setup, my Neovim config (moving it to Lua)
 ```
 ### Working On
-[netinfo](https://github.com/submus/netinfo "Python network info tool"), goarp
+[netinfo](https://github.com/submus/netinfo "Python network info tool"), goarp, [wirebench](https://github.com/submus/wirebench)
 
 ### Tools I use
 
