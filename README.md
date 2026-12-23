@@ -15,7 +15,7 @@ IT student at UW Tacoma · Information Assurance & Cybersecurity
 
 ### About
 
-I am currently working through Cisco's CCNA, running a small home lab, and building tools I actually use, like `netinfo`, a Python script that pulls my network info in one command.
+I am currently preparing for next quarter courses and working on some projects. 
 
 I'm aiming for DevOps and SRE, with security research on the side.
 
