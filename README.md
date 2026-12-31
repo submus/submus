@@ -13,7 +13,7 @@ IT student at UW Tacoma · Information Assurance & Cybersecurity
 
 ### About
 
-I am currently preparing for the winter quarter courses and working on some projects. 
+I am currently preparing for my winter quarter courses and working on some projects. 
 
 I'm aiming for DevOps and SRE, with security research on the side.
 
