@@ -24,7 +24,9 @@ learning   reviewing networking basics, Linux, dsa, AWS
 building   home lab setup, my Neovim config (moving it to Lua)
 ```
 ### Working On
-[netinfo](https://github.com/submus/netinfo "Python network info tool"), goarp, [wirebench](https://github.com/submus/wirebench)
+
+[netinfo](https://github.com/submus/netinfo "Python network info tool"), goarp, [wirebench](https://github.com/submus/wirebench),
+[ListenCard](https://github.com/submus/ListenCard)
 
 ### Tools I use
 
@@ -35,6 +37,10 @@ building   home lab setup, my Neovim config (moving it to Lua)
 ![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-333333?style=flat-square&logo=cisco&logoColor=white)
 ![Oh My Zsh](https://img.shields.io/badge/Oh%20My%20Zsh-333333?style=flat-square&logo=ohmyzsh&logoColor=white)
+
+### Favorite Motto
+
+"If I don't have to do it, I won't. If I do have to do it, make it quick”
 
 ### Stats
 
