@@ -41,6 +41,7 @@ building   home lab setup, my Neovim config (moving it to Lua)
 ### Favorite Motto
 
 "If I don't have to do it, I won't. If I do have to do it, make it quick”
+                                                                    ~Oreki
 
 ### Stats
 
